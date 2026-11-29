@@ -48,10 +48,9 @@ teamBuzzle은 이들이 HTML·CSS·JavaScript를 몰라도 웹사이트를 직�
 
 | 저장소 | 설명 |
 |---|---|
-| [`bds`](https://github.com/teamBuzzle/bds) | 버즐 디자인 시스템. 버즐 제품 전반에서 쓰는 공통 컴포넌트 |
 | [`cozzle`](https://github.com/teamBuzzle/cozzle) | Claude Code·Codex를 위한 에이전트 개발 환경. 터미널, 브라우저, 에디터, Git을 하나의 네이티브 앱으로 (Rust + gpui) |
 
-두 저장소 모두 MIT 라이선스로 공개되어 있습니다. 제품 코드 저장소는 비공개로 운영합니다.
+MIT 라이선스로 공개되어 있습니다. 제품 코드 저장소는 비공개로 운영합니다. 디자인 시스템 [`bds`](https://github.com/teamBuzzle/bds)는 2026-11-29 지원을 종료하고 보관했습니다.
 
 ## 기술 스택
 
