@@ -1,0 +1,33 @@
+name: 버그
+description: 기대한 대로 동작하지 않는 것
+type: Bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 요약
+      description: 한 줄. 무엇을 왜 하는지.
+      placeholder: 게시된 사이트에서 목록→상세 이동이 404가 난다
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: 대상
+      description: 레포 · 경로 · 화면이나 엔드포인트. 모르면 "조사 필요"
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      description: 실행해서 참/거짓이 나오는 문장. 하위 항목도 체크박스로 적는다.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: 제약
+      description: 이 이슈에만 해당하는 함정. 없으면 비워 둔다.
